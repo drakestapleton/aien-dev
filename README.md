@@ -1,3 +1,7 @@
+> **This is my old personal account, not maintained.** My work now lives in the [aien-dev](https://github.com/aien-dev) organization. Sovereign Intelligence (SI), my own AI on a DGX Spark, is at [aien-dev/sovereign-intelligence](https://github.com/aien-dev/sovereign-intelligence); its alpha status and evidence are at the top of that README. Repositories and links here (including aien-dev/aienos, now aien-dev/aienux) are not part of any release. Please open issues and security reports in aien-dev, not here.
+>
+> **Withdrawn:** Modular MAX and Mojo, the SRCL-1.0 licence, `curl | sh` and `curl | bash` installers, and every performance figure published before 2026-09-23. Anything below that says otherwise is out of date.
+
 <div align="center">
 
 <img src="aien-butterfly.webp" alt="AIEN butterfly mark" width="180" />
